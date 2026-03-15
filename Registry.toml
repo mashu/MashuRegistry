@@ -1,0 +1,5 @@
+name = "MashuRegistry"
+uuid = "dc6d7955-d9ec-46be-b9bd-78ba8b3e499c"
+repo = "https://github.com/mashu/MashuRegistry.git"
+
+[packages]
